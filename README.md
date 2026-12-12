@@ -13,7 +13,7 @@ El video organiza los 20 proyectos en cinco niveles de complejidad creciente. La
 | # | Proyecto | Qué implementar | repo |
 | --- | --- | --- | --- |
 | 1 | [Compresor Huffman](https://www.youtube.com/watch?v=mXAwU_sKqg0&t=42s) | Compresión sin pérdida mediante frecuencias de bytes, un árbol de prefijos y empaquetado de bits. | |
-| 2 | [Motor de expresiones regulares](https://www.youtube.com/watch?v=mXAwU_sKqg0&t=52s) | Reconocimiento de patrones; comparar backtracking con un autómata no determinista de Thompson. | |
+| 2 | [Motor de expresiones regulares](https://www.youtube.com/watch?v=mXAwU_sKqg0&t=52s) | Reconocimiento de patrones; comparar backtracking con un autómata no determinista de Thompson. | [Repositorio](https://github.com/julianweitzman/motor-expresiones-regulares) |
 | 3 | [Escáner de puertos](https://www.youtube.com/watch?v=mXAwU_sKqg0&t=62s) | Explorar puertos con sockets no bloqueantes y `poll()`. | |
 | 4 | [Shell Unix](https://www.youtube.com/watch?v=mXAwU_sKqg0&t=82s) | Interpretar comandos, crear procesos con `fork` y `exec`, conectar pipes e implementar comandos internos como `cd`. | |
 
