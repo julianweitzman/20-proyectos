@@ -1,3 +1,3 @@
 # 20-proyectos
 
-![Link](https://youtu.be/mXAwU_sKqg0?si=rJYRwvYfUTK8cLCR)
+![Link](https://www.youtube.com/watch?v=mXAwU_sKqg0)
