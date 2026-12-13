@@ -1,8 +1,6 @@
-# 20-proyectos
+# Posibles proyectos
 
-[![Ver video](https://img.youtube.com/vi/mXAwU_sKqg0/hqdefault.jpg)](https://www.youtube.com/watch?v=mXAwU_sKqg0)
-
-## Proyectos propuestos
+## Proyectos propuestos por el video
 
 Fuente: [20 Programming Projects That Will Make You A God At Coding — The Coding Gopher](https://www.youtube.com/watch?v=mXAwU_sKqg0).
 
@@ -52,3 +50,8 @@ El video organiza los 20 proyectos en cinco niveles de complejidad creciente. La
 | 18 | [Registro tipo Kafka](https://www.youtube.com/watch?v=mXAwU_sKqg0&t=312s) | Construir un registro segmentado de solo anexado, con `mmap` y transferencia sin copias (zero-copy). | |
 | 19 | [Motor de consenso Raft](https://www.youtube.com/watch?v=mXAwU_sKqg0&t=322s) | Implementar el algoritmo de consenso Raft para coordinar un conjunto de nodos. | |
 | 20 | [Agente de programación](https://www.youtube.com/watch?v=mXAwU_sKqg0&t=339s) | Conectar un modelo de lenguaje con un ciclo de herramientas, modificaciones de código, un entorno aislado y pruebas. | |
+
+## Ideas de proyectos propios
+
+- [ ] Un seudo obsidian, capas de indexar los links y buscar arcivos de forma eficiente. También tiene que tener soporte para tags.
+
