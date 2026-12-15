@@ -53,6 +53,7 @@ El video organiza los 20 proyectos en cinco niveles de complejidad creciente. La
 
 ## Ideas de proyectos propios
 
-- [ ] Un seudo obsidian, capas de indexar los links y buscar archivos de forma eficiente. También tiene que tener soporte para tags.
-- [ ] Desarrollar una TUI, posiblemente lo mas cómodo seria que fuese para el seudo obsidian. Hay que ver si desarrollarlo con o sin bibliotecas, pero diría sin bibliotecas.
+- [ ] Un seudo-Obsidian, capaz de indexar los links y buscar archivos de forma eficiente. También tiene que tener soporte para tags.
+- [ ] Desarrollar una TUI; posiblemente lo más cómodo sería que fuese para el seudo-Obsidian. Hay que ver si desarrollarlo con o sin bibliotecas, pero diría sin bibliotecas.
+- [ ] Algún motor gráfico muy básico, capaz de renderizar figuras en 2D.
 
