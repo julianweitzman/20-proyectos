@@ -53,5 +53,5 @@ El video organiza los 20 proyectos en cinco niveles de complejidad creciente. La
 
 ## Ideas de proyectos propios
 
-- [ ] Un seudo obsidian, capas de indexar los links y buscar arcivos de forma eficiente. También tiene que tener soporte para tags.
+- [ ] Un seudo obsidian, capas de indexar los links y buscar archivos de forma eficiente. También tiene que tener soporte para tags.
 
